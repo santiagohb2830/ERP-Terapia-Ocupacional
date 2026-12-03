@@ -17,6 +17,7 @@ Esta Wiki está organizada para que cualquier desarrollador, arquitecto o stakeh
 | [05. Flujos Críticos y Secuencias](05-flujos-secuencia.md) | Diagramas de secuencia para agenda 1-31, cancelaciones por WhatsApp (n8n), conciliación OCR y facturación RIPS + DIAN. |
 | [06. Roadmap por Fases](06-roadmap-fases.md) | Plan de construcción incremental en 7 fases y criterios de verificación. |
 | [07. Análisis de Proveedores DIAN y Costos Cloud](07-analisis-proveedores-costos.md) | Marco de evaluación para elegir proveedor DIAN (MATIAS / Factus / Alegra) y comparativa de infraestructura antes de decidir nube. |
+| [08. Flujo de Ramas y Despliegue (Git Workflow)](08-git-workflow.md) | Estrategia de ramas `develop -> release -> main` para promoción a producción. |
 
 ---
 
